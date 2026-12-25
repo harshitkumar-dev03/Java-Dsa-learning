@@ -8,7 +8,6 @@ public class primeNumber{
         }
 
     }
-
     static boolean checkPrime(int num) {
         if(num <= 1){
             return false;
